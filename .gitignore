@@ -1,0 +1,29 @@
+# Trained models
+face_model.yml
+label_map.txt
+
+# Face dataset (privacy)
+faces_dataset/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+.venv/
+venv/
+env/
